@@ -48,4 +48,7 @@ https://pypi.org/
 # 安装yolo
 pip install ultralytics==8.3.168
 
+# 安装 pywin
+pip install pywin32==311
+
 ```
