@@ -39,3 +39,12 @@ pip config set global.index-url https://pypi.tuna.tsinghua.edu.cn/simple
 # 查看配置是否正确
 pip config list
 ```
+
+# pip命令
+```bash
+# pip 官网
+https://pypi.org/
+
+# 安装yolo
+
+```
