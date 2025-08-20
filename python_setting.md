@@ -51,4 +51,7 @@ pip install ultralytics==8.3.168
 # 安装 pywin
 pip install pywin32==311
 
+# 列出所有安装的包
+pip list
+
 ```
