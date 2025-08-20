@@ -59,7 +59,8 @@ pip list
 # PyCharm
 ```bash
 # 配置QTDesigner
-[QTDesigner](https://codeup.aliyun.com/5ea8fd56e17c0e0001fda3f3/wk1817/notesdailyuse/blob/master/PyUic.png)
+![Image text](https://codeup.aliyun.com/5ea8fd56e17c0e0001fda3f3/wk1817/notesdailyuse/blob/06aee8773291ed8fad8336d2d9f340aabfc1654b/QTDesigner.png)
+
 File->setting->Tools->External Tools->
 Name: 工具名称随便起一个
 Program: 引入“designer.exe”路径 
