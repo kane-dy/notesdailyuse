@@ -59,7 +59,7 @@ pip list
 # PyCharm
 ```bash
 # 配置QTDesigner
-![Image text] (QTDesigner.png)
+![](QTDesigner.png)
 
 File->setting->Tools->External Tools->
 Name: 工具名称随便起一个
