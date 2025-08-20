@@ -1,0 +1,1 @@
+[1、python 设置] (https://codeup.aliyun.com/5ea8fd56e17c0e0001fda3f3/wk1817/notesdailyuse/blob/ffb0324e8a923e1cac701b9b07c980801c82f1e4/python_setting.md)
