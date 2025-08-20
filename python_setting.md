@@ -12,7 +12,17 @@ C:\ProgramData\anaconda3\Scripts\Library\bin
 # 测试环境
 conda --version
 ```
+# anconda 常用命令
+```bash
+# 查看环境
+conda env list
 
+#创建环境
+conda create -n py38 python=3.8
+
+#切换环境
+conda activate py38
+```
 #  2、pip 设置
 
 ```bash
