@@ -1,4 +1,4 @@
-# 1、anconda
+# anconda
 ```bash
 #官网下载
 https://www.anaconda.com/download/success
@@ -13,6 +13,7 @@ C:\ProgramData\anaconda3\Scripts\Library\bin
 conda --version
 ```
 # anconda 常用命令
+
 ```bash
 # 查看环境
 conda env list
@@ -23,7 +24,7 @@ conda create -n py38 python=3.8
 #切换环境
 conda activate py38
 ```
-#  2、pip 设置
+#  pip 设置
 
 ```bash
 #首先，可以使用以下命令查看当前 pip 的配置信息：
