@@ -12,3 +12,9 @@ python -m pip install --upgrade pip
 ### 清华源
 pip config set global.index-url https://pypi.tuna.tsinghua.edu.cn/simple
 ```
+
+## 4、查看配置
+```bash
+# 查看配置是否正确
+pip config list
+```
