@@ -55,3 +55,19 @@ pip install pywin32==311
 pip list
 
 ```
+
+# PyCharm
+```bash
+# 配置QTDesigner
+[QTDesigner](QTDesigner.png)
+File->setting->Tools->External Tools->
+Name: 工具名称随便起一个
+Program: 引入“designer.exe”路径 
+点击OK
+
+# 配置PyUic
+[PyUic](PyUic.png)
+program: pyuic6.exe 的路径
+Argument: -o $FileNameWithoutExtension$.py $FileName$
+Working directory: $FileDir$
+```
