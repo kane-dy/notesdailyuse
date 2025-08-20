@@ -10,7 +10,7 @@ C:\ProgramData\anaconda3
 C:\ProgramData\anaconda3\Scripts
 C:\ProgramData\anaconda3\Scripts\Library\bin
 # 测试环境
- conda --version
+conda --version
 ```
 
 #  2、pip 设置
