@@ -73,3 +73,18 @@ Argument: -o $FileNameWithoutExtension$.py $FileName$
 Working directory: $FileDir$
 ```
 ![PyUic](PyUic.png)
+
+# 转移conda环境 虚拟环境
+```bash
+#pc1安装conda-pack
+pip install conda-pack
+# 打包自己的conda环境虚拟环境
+conda pack -n py38  #wxs为环境名，打包之后的文件名为wxs.tar.gz
+
+# 到新的anaconda3 
+# anaconda3的环境文件夹名为“C:\\Users/wangk/.conda/envs/”
+# 进入文件夹解压
+# 最后激活
+conda activate py38
+
+```
