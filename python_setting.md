@@ -64,7 +64,7 @@ File->setting->Tools->External Tools->
 Name: 工具名称随便一个
 Program: 引入“designer.exe”路径 
 ```
-![](QTDesigner.png)
+![](/file/QTDesigner.png)
 ```bash
 # 配置PyUic
 Name: 工具名称随便一个
@@ -72,7 +72,7 @@ program: pyuic6.exe 的路径
 Argument: -o $FileNameWithoutExtension$.py $FileName$
 Working directory: $FileDir$
 ```
-![PyUic](PyUic.png)
+![PyUic](/file/PyUic.png)
 
 # 转移conda环境 虚拟环境
 ```bash
